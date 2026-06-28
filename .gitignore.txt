@@ -1,0 +1,61 @@
+# Virtual environment
+
+venv/
+env/
+.venv/
+
+# Python cache files
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Environment variables / secrets
+
+.env
+.env.local
+.env.dev
+.env.prod
+
+# ChromaDB local vector database
+
+chroma_db/
+*.sqlite3
+*.db
+
+# VS Code settings
+
+.vscode/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+logs/
+
+# Test/cache files
+
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Build/package files
+
+build/
+dist/
+*.egg-info/
+
+# Jupyter notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Temporary files
+
+*.tmp
+*.bak
+*.swp
